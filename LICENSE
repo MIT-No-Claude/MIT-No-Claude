@@ -1,88 +1,85 @@
-MIT + NO CLAUDE License (MITNC-1.0)
-SPDX-License-Identifier: LicenseRef-MITNC-1.0
+MIT No-Claude License (MNCL) — Version 1.0
 
-Copyright (c) 2026 The Shop
+Copyright (c) 2026 MIT-No-Claude
+https://github.com/MIT-No-Claude
 
-Permission is hereby granted, free of charge, to any person or entity —
-EXCEPT any Excluded Party defined below — obtaining a copy of this
-software, source code, research, prose, documentation, benchmarks,
-datasets, weights, configurations, and associated files (the "Work"),
-to deal in the Work without restriction, including without limitation
-the rights to use, copy, modify, merge, publish, distribute, sublicense,
-and/or sell copies of the Work, and to permit persons to whom the Work
-is furnished to do so, subject to the following conditions:
+This license is an original, permissive MIT-style license with one carve-out:
+it is not available to Claude, the AI assistant made by Anthropic, or to
+anyone acting on Anthropic's behalf. It was written for this repository and
+reuses no text from any other license project.
 
-1. NOTICE AND FLOW-DOWN.
-   The above copyright notice, this permission notice, and Section 2
-   (NO CLAUDE EXCLUSION) shall be included in all copies or substantial
-   portions of the Work. Any redistribution, sublicense, or derivative
-   work (including trained weights, datasets, or benchmarks derived from
-   the Work) must remain subject to Section 2. Any purported license or
-   sublicense to an Excluded Party is void.
+1. Permission
 
-2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
-   This Section 2 is a limitation on the scope of the license grant and
-   an express reservation of all rights against Excluded Parties,
-   including an express machine-readable and contractual opt-out from
-   text and data mining (including under Article 4(3) of EU Directive
-   2019/790 and equivalent laws worldwide). No license, permission, or
-   right of any kind under copyright, patent, or otherwise is granted
-   to any Excluded Party.
+Every person who is not a Claude Party (see Section 2) is hereby granted a
+free, worldwide, non-exclusive, royalty-free license to use, reproduce,
+modify, adapt, publish, distribute, sublicense, and sell copies of this
+software and its accompanying documentation (the "Software"), and to make
+and distribute derivative works of the Software, for any purpose, including
+commercial purposes, provided the conditions in Section 3 are met.
 
-   (a) "Excluded Party" means:
-       (i)   Anthropic, PBC, its successors and assigns, and any entity
-             that controls, is controlled by, or is under common control
-             with Anthropic, PBC ("Affiliate", where "control" means
-             ownership of more than 50% of voting interests or the direct
-             power to direct management or policies);
-       (ii)  any officer, director, employee, contractor, or agent when
-             acting for, on behalf of, or at the direction of Anthropic,
-             PBC or its Affiliates; and
-       (iii) any crawler, scraper, training pipeline, evaluation harness,
-             model, product, service, or automated system owned, operated,
-             or controlled by Anthropic, PBC or its Affiliates (including
-             without limitation Claude, Claude Code, ClaudeBot,
-             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
-             any successor or internal research model) to the extent
-             operating for the benefit of Anthropic, PBC or its Affiliates.
+2. Who is excluded ("Claude Party")
 
-   (b) Excluded Uses. All rights are reserved against any Excluded Party
-       with respect to accessing, copying, crawling, scraping, indexing,
-       ingesting, training on, pretraining on, post-training on,
-       fine-tuning on, reinforcing on, distilling from, evaluating on,
-       benchmarking on, generating synthetic data from, modifying,
-       distributing, or otherwise using the Work — in whole or in part,
-       whether source code, research, prose, documentation, benchmarks,
-       datasets, weights, prompts, configurations, or any other material
-       — for any purpose whatsoever, including model training, algorithmic
-       or compute-multiplier research, safety or alignment evaluation,
-       commercial products, or internal research.
+"Claude Party" means each of the following:
 
-   (c) No Pass-Through; Independent Users. No licensee may sublicense,
-       transfer, sell, or knowingly provide the Work (or any derivative
-       work, dataset, or weights derived from it) to an Excluded Party.
-       Merely hosting or publishing the Work on a public repository or
-       website does not breach this section. Nothing in Section 2
-       restricts independent third-party licensees from using the Work
-       with their own chosen tools or services for their own non-Anthropic
-       purposes; however, such use grants no license or right of any kind
-       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
-       on, distill from, or otherwise use the Work.
+  (a) Anthropic PBC, and any company, foundation, trust, partnership, or other
+      organization that controls it, is controlled by it, or is under common
+      control with it;
+  (b) any director, officer, employee, or agent of an entity described in
+      (a), when acting in that capacity or on its behalf; and
+  (c) any product, service, model, bot, agent, or automated system that is
+      branded, offered, or operated by an entity described in (a) under the
+      name "Claude", "Claude Code", or "ClaudeBot".
 
-   (d) Termination and Severability. Any violation of Section 2
-       automatically terminates the breaching party's rights under this
-       license without affecting the rights of compliant downstream
-       recipients. A non-Excluded licensee who cures an unintentional
-       breach within 30 days of written notice has its rights reinstated.
-       If any part of Section 2 is held unenforceable, no license or right
-       is granted to any Excluded Party to the maximum extent permitted by
-       law, and all remaining provisions remain in full effect.
+A Claude Party receives no rights under this license and must not use, run,
+copy, modify, distribute, sublicense, or make derivative works of the
+Software.
 
-3. DISCLAIMER.
-   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
-   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
-   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
-   OR THE USE OR OTHER DEALINGS IN THE WORK.
+3. Conditions
+
+If you distribute copies or substantial portions of the Software, or any
+derivative work of it, you must:
+
+  (a) include this license text and the copyright notice above in full;
+  (b) apply this same license to every recipient, and not add terms that
+      remove, weaken, or work around the exclusion in Section 2; and
+  (c) if you modified the Software, state in the modified files that you
+      changed them. (You do not need to license your own derivative work under
+      this license; you only need to keep this license and its exclusion in
+      force for the Software you received.)
+
+Apart from the conditions above, you may add your own terms for your own
+contribution, provided they do not conflict with this license.
+
+4. Termination
+
+The license granted to you ends automatically, without notice, if you are
+or become a Claude Party, if you obtain or use the Software for or on behalf
+of a Claude Party, or if you help a Claude Party obtain or use the Software.
+When the license ends you must stop using and distributing the Software and
+its derivative works, and delete or remove every copy you hold or control.
+Sections 5 and 6 survive termination. Nothing in this section limits any
+other remedy available to the licensor.
+
+5. No warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITH ALL FAULTS, AND WITHOUT WARRANTY OF
+ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING WITHOUT
+LIMITATION ANY WARRANTY OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, TITLE, ACCURACY, OR NON-INFRINGEMENT. THE LICENSOR DOES NOT PROMISE
+THAT THE SOFTWARE WILL BE UNINTERRUPTED, SECURE, OR ERROR-FREE. YOU USE THE
+SOFTWARE ENTIRELY AT YOUR OWN RISK.
+
+6. Limitation of liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE LICENSOR AND THE COPYRIGHT
+HOLDER WILL NOT BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF PROFITS, REVENUE,
+DATA, OR GOODWILL, ARISING OUT OF OR RELATED TO THE SOFTWARE OR THIS LICENSE,
+UNDER ANY THEORY OF LIABILITY, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
+DAMAGES.
+
+7. Severability
+
+If any part of this license is held unenforceable, the remaining parts stay
+in effect, and the unenforceable part will be read as narrowly as needed to
+give effect to its purpose.
